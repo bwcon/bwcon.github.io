@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vice City mods by bwcon</title>
+<meta name="description" content="Free, open-source story mode mods for Vice City on PC: HUD Meters, Mission &amp; Moments Replay, Real Android Phone, with an FPV drone, stereoscopic 3D and sim rig support in the works.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bwcon.github.io/vcmods/">
+<meta property="og:title" content="Vice City mods by bwcon">
+<meta property="og:description" content="Free, open-source story mode mods for Vice City on PC.">
+<meta property="og:image" content="https://bwcon.github.io/vcmods/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14101c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314101c'/%3E%3Cpath d='M7 8l9 17 9-17' fill='none' stroke='%23ff4f8b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  @font-face { font-family: "Tilt Neon"; src: url(tilt-neon.woff2) format("woff2"); font-display: swap }
+  :root { color-scheme: dark; --bg: #14101c; --text: #f3eef8; --soft: #bfb3cc; --line: #392e4a; --pink: #ff4f8b; --cyan: #6fe3f2 }
+  * { box-sizing: border-box }
+  html { scroll-behavior: smooth }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 18px/1.55 system-ui, sans-serif }
+  header, main, footer { width: min(1240px, 100% - 40px); margin-inline: auto }
+  h1, h2 { font-family: "Tilt Neon", system-ui, sans-serif; font-weight: 400; line-height: 1.1; margin: 0; text-wrap: balance }
+  h1 { font-size: clamp(44px, 8vw, 88px); color: #ffd9e6; text-shadow: 0 0 14px #ff4f8bb0, 0 0 48px #ff4f8b70 }
+  h2 { font-size: clamp(28px, 3.2vw, 38px) }
+  p { margin: 0; max-width: 62ch }
+  a { color: var(--cyan); text-underline-offset: 3px }
+  a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 8px }
+  header { padding: clamp(44px, 8vw, 88px) 0 clamp(36px, 5vw, 60px) }
+  header p { margin-top: 18px; font-size: 21px; color: var(--soft) }
+  .mod { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 52px); align-items: center; padding: clamp(32px, 5vw, 56px) 0; border-top: 1px solid var(--line) }
+  .mod img { display: block; width: 100%; height: auto; border-radius: 10px }
+  .mod a:has(img) { display: block }
+  .mod p { margin-top: 14px }
+  .mod ul { margin: 16px 0 0; padding-left: 20px; color: var(--soft) }
+  .mod li::marker { color: var(--pink) }
+  .mod .note { color: #ffd479; font-size: 16px }
+  .links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 24px }
+  .button { padding: 11px 22px; border-radius: 8px; background: var(--pink); color: var(--bg); font-weight: 700; text-decoration: none }
+  .button:hover { background: #ff79a7 }
+  .start { border-top: 1px solid var(--line); padding: clamp(32px, 5vw, 56px) 0 }
+  .start ol { margin: 18px 0 0; padding-left: 24px; max-width: 70ch }
+  .start li + li { margin-top: 10px }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--soft); font-size: 16px }
+  footer p + p { margin-top: 8px }
+  @media (max-width: 820px) { .mod { grid-template-columns: minmax(0, 1fr) } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Vice City mods</h1>
+  <p>Free, open-source mods for story mode on PC, made by bwcon. They run wherever your Vice City runs.</p>
+</header>
+<main>
+  <article class="mod" id="hud-meters">
+    <a href="https://bwcon.github.io/vice-hud-meters/" aria-label="Watch the HUD Meters trailer"><img src="img/hud-meters.jpg" width="1280" height="720" alt="HUD Meters cover: a criminal profile meter and a relationship meter over a rainy neon street"></a>
+    <div>
+      <h2>HUD Meters</h2>
+      <p>See your relationship and your criminal profile live on the screen. The game hides both scores.</p>
+      <ul>
+        <li>The meter shows each change as it happens</li>
+        <li>Raise, lower or lock a score in a small menu</li>
+        <li>F12 opens it, or RB + left stick click</li>
+      </ul>
+      <div class="links">
+        <a class="button" href="https://github.com/bwcon/vice-hud-meters/releases/latest">Download HUD Meters</a>
+        <a href="https://bwcon.github.io/vice-hud-meters/">Trailer</a>
+        <a href="https://github.com/bwcon/vice-hud-meters#readme">Guide</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="mod" id="mission-replay">
+    <a href="https://bwcon.github.io/vice-mission-replay/" aria-label="Watch the Mission &amp; Moments Replay videos"><img src="img/mission-replay.jpg" width="1280" height="720" loading="lazy" alt="Mission &amp; Moments Replay cover: a neon rewind sign over a wet street at night"></a>
+    <div>
+      <h2>Mission &amp; Moments Replay</h2>
+      <p>Play your finished story missions again, from the beginning or from your favorite part.</p>
+      <ul>
+        <li>Pick a chapter, a mission and a part</li>
+        <li>Mark the best moments as favorites</li>
+        <li>F5 opens it, or LB + left stick click</li>
+      </ul>
+      <p class="note">Early version. Save by hand in a new slot before your first replay, and read the guide.</p>
+      <div class="links">
+        <a class="button" href="https://github.com/bwcon/vice-mission-replay/releases">Download Mission Replay</a>
+        <a href="https://bwcon.github.io/vice-mission-replay/">Videos</a>
+        <a href="https://github.com/bwcon/vice-mission-replay#readme">Guide</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="mod" id="real-phone">
+    <img src="img/real-phone.jpg" width="1280" height="549" loading="lazy" alt="Real Android Phone Mod cover: a hand holds a phone with its home screen, beside a neon street at night">
+    <div>
+      <h2>Real Android Phone</h2>
+      <p>Your own Android phone appears on the phone in the game, and you can use it there.</p>
+      <ul>
+        <li>Open your apps with the mouse</li>
+        <li>Connect with USB or Wi-Fi</li>
+        <li>See your real calls and messages while you play</li>
+      </ul>
+      <p class="note">Needs ReShade 6.8.0 or later with add-on support, not ViceHook. Android 11 or later.</p>
+      <div class="links">
+        <a class="button" href="https://github.com/bwcon/vice-real-phone/releases/latest">Download Real Phone</a>
+        <a href="https://github.com/bwcon/vice-real-phone#readme">Guide</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="mod" id="fpv">
+    <img src="img/fpv.jpg" width="1280" height="720" loading="lazy" alt="LibFPV cover: a racing drone flies through neon rings, beside a wasp with FPV goggles, over a wet street at night">
+    <div>
+      <h2>Vice City FPV</h2>
+      <p>Fly an FPV drone through the city with your own radio. It runs real Betaflight firmware through <a href="https://github.com/hammerill/libfpv">libfpv</a>.</p>
+      <ul>
+        <li>Fly the game's own drone races with your radio</li>
+        <li>Build your own tracks and race your ghost</li>
+        <li>Set up the drone in Betaflight, even its LEDs</li>
+      </ul>
+      <p class="note">Not released yet. The download will be here when it is ready.</p>
+    </div>
+  </article>
+
+  <article class="mod" id="stereo-3d">
+    <img src="img/stereo-3d.jpg" width="1280" height="549" loading="lazy" alt="True Stereoscopic 3D cover: a rider on a motorcycle jumps through a burning neon ring on a wet street at night">
+    <div>
+      <h2>True Stereoscopic 3D</h2>
+      <p>Play in real 3D on AR glasses and 3D monitors. The game is drawn separately for each eye, so the depth is real.</p>
+      <ul>
+        <li>Both eyes show the same moment, side by side</li>
+        <li>Set the 3D strength and the convergence while you play</li>
+        <li>No VR headset needed</li>
+      </ul>
+      <p class="note">Coming soon. It is in testing now.</p>
+    </div>
+  </article>
+
+  <article class="mod" id="sim-rig">
+    <img src="img/sim-rig.jpg" width="1280" height="549" loading="lazy" alt="Ultimate Sim Rig and Arcade Mod cover: a muscle car beside a racing rig with a wheel, pedals and a shifter">
+    <div>
+      <h2>Ultimate Sim Rig &amp; Arcade Mod</h2>
+      <p>Use your own wheel, pedals and other rig hardware in the game.</p>
+      <ul>
+        <li>Drive with a wheel and pedals, with force feedback</li>
+        <li>A setup program finds your devices, step by step</li>
+        <li>Planned: SimHub data, flight sticks and a light gun shooting gallery</li>
+      </ul>
+      <p class="note">Coming soon. The wheel part is in testing now.</p>
+    </div>
+  </article>
+
+  <section class="start">
+    <h2>Before you install</h2>
+    <ol>
+      <li>You need the game, build 1.0.2.1, and a game runner: the program that runs it on your PC.</li>
+      <li>Install <a href="https://github.com/0x000NULL/vicehook/releases/latest">ViceHook</a> 0.9.0 or later. It loads the mods.</li>
+      <li>Close the game, and copy the mod from its zip into your <code>mods</code> folder.</li>
+    </ol>
+  </section>
+</main>
+<footer>
+  <p>Found a bug? Open an issue on the mod's page on <a href="https://github.com/bwcon">GitHub</a>.</p>
+  <p>These are unofficial fan projects. They contain no game files, and the makers of the game did not approve them.</p>
+</footer>
+</body>
+</html>
